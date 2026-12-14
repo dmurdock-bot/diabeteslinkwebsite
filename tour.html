@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive app tour | DiabetesLink</title>
+  <meta name="description" content="Explore a fictional day with Alex in the read-only iPhone tour, from recent notes and meals to supplies and travel.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://www.diabeteslink.co.uk/tour.html">
+  <link rel="icon" href="assets/diabeteslink-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/diabeteslink-icon.png">
+  <meta property="og:title" content="Interactive app tour | DiabetesLink">
+  <meta property="og:description" content="Explore a fictional day with Alex in the read-only iPhone tour, from recent notes and meals to supplies and travel.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://www.diabeteslink.co.uk/tour.html">
+  <meta property="og:image" content="https://www.diabeteslink.co.uk/assets/breakfast.webp">
+  <meta property="og:image:alt" content="A mother and daughter looking at a phone over breakfast.">
+  <link rel="preload" href="assets/Manrope_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="tour.css">
+  <script src="tour.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="logo" href="index.html" aria-label="DiabetesLink home">
+        <img src="assets/diabeteslink-wordmark.png" width="1098" height="259" alt="DiabetesLink">
+      </a>
+      <nav aria-label="Main" id="navigation">
+        <a href="index.html">Home</a>
+        <a href="tour.html" aria-current="page">App tour</a>
+        <a href="families.html">Families</a>
+        <a href="schools.html">Schools</a>
+        <a href="faq.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn theme" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="icon i-Moon" aria-hidden="true" focusable="false"><use href="#icon-Moon"/></svg><svg class="icon i-Sun" aria-hidden="true" focusable="false"><use href="#icon-Sun"/></svg></button>
+        <a class="btn open" href="https://diabeteslink.web.app/">Open web app <svg class="icon i-ArrowUpRight" aria-hidden="true" focusable="false"><use href="#icon-ArrowUpRight"/></svg></a>
+        <button id="nav-toggle" class="icon-btn" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><svg class="icon i-Menu" aria-hidden="true" focusable="false"><use href="#icon-Menu"/></svg><svg class="icon i-X" aria-hidden="true" focusable="false"><use href="#icon-X"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="demo wrap" aria-labelledby="demo-title">
+      <div class="demo-intro">
+        <p class="kicker">Interactive app tour</p>
+        <h1 id="demo-title">A day with Alex</h1>
+        <span class="demo-label"><svg class="icon i-ShieldCheck" aria-hidden="true" focusable="false"><use href="#icon-ShieldCheck"/></svg> Fictional data · Read-only</span>
+      </div>
+      <div class="device" role="region" aria-label="DiabetesLink iPhone preview, fictional data, read-only">
+        <div class="device-header">
+          <img src="assets/diabeteslink-wordmark.png" alt="DiabetesLink" width="1098" height="259">
+          <span class="avatar" aria-label="Sam Taylor">ST</span>
+        </div>
+        <div class="screens">
+          <section class="screen" role="tabpanel" tabindex="0" aria-labelledby="tab-home" id="home">
+            <div class="inside">
+              <div class="sheet reading">
+                <span class="mood"><svg class="icon i-Smile" aria-hidden="true" focusable="false"><use href="#icon-Smile"/></svg></span>
+                <strong>Alex’s glucose is stable</strong>
+                <div class="value">6.1 <svg class="icon i-ArrowRight" aria-hidden="true" focusable="false"><use href="#icon-ArrowRight"/></svg> <small>mmol/L</small></div>
+                <small>0.0 mmol/L</small>
+                <span class="pill"><svg class="icon i-Clock3" aria-hidden="true" focusable="false"><use href="#icon-Clock3"/></svg> Updated 1 minute ago · Stable</span>
+                <div class="metrics tiles"><div><b class="in">98%</b><span>In range</span></div><div><b class="lo">1</b><span>Hypo</span></div><div><b class="">0</b><span>Hyper</span></div></div>
+                <small>Today · 159 loaded readings · sample-based summary</small>
+              </div>
+              <h2>Recent notes</h2>
+              <details class="sheet note"><summary><span class="badge blue"><svg class="icon i-MessageSquareText" aria-hidden="true" focusable="false"><use href="#icon-MessageSquareText"/></svg></span><span class="line-text"><strong>Jamie Taylor</strong><small>Lunch logged – pasta with tomato and basil.</small></span><time datetime="12:34">41m ago</time><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><strong>Sam · 12:48</strong><small>Thanks, I’ve seen the lunch entry.</small></div></details>
+              <details class="sheet note"><summary><span class="badge amber"><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg></span><span class="line-text"><strong>Penne with tomato and basil</strong><small>48 g carbs · Lunch</small></span><time datetime="12:34">41m ago</time><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><div class="split"><span>Penne</span><b>42 g</b></div><div class="split"><span>Tomato and basil sauce</span><b>6 g</b></div><div class="split"><strong>Total carbs</strong><strong>48 g</strong></div></div></details>
+              <div class="sheet note"><span class="badge blue"><svg class="icon i-MessageSquareText" aria-hidden="true" focusable="false"><use href="#icon-MessageSquareText"/></svg></span><span class="line-text"><strong>Grandma</strong><small>PE kit packed for tomorrow.</small></span><time datetime="11:40">11:40</time></div>
+              <div class="sheet note"><span class="badge blue"><svg class="icon i-MessageSquareText" aria-hidden="true" focusable="false"><use href="#icon-MessageSquareText"/></svg></span><span class="line-text"><strong>Jamie Taylor</strong><small>Spare supplies are in the front pocket.</small></span><time datetime="08:15">08:15</time></div>
+              <button type="button" class="app-row" data-jump="diary">View diary<svg class="icon i-ChevronRight" aria-hidden="true" focusable="false"><use href="#icon-ChevronRight"/></svg></button>
+            </div>
+          </section>
+          <section class="screen" role="tabpanel" tabindex="0" aria-labelledby="tab-diary" id="diary" inert>
+            <div class="inside">
+              <div class="sheet" id="day-summary"><div class="metrics "><div><b class="lo">1</b><span>Hypo</span></div><div><b class="hi">0</b><span>Hyper</span></div><div><b class="in">98%</b><span>In range</span></div><div><b class="">6.2</b><span>Avg mmol/L</span></div><div><b class="hi">48g</b><span>Carbs</span></div></div></div>
+              <div class="sheet date-nav">
+                <button type="button" aria-label="Previous day" title="Previous day" id="previous-day"><svg class="icon i-ChevronLeft" aria-hidden="true" focusable="false"><use href="#icon-ChevronLeft"/></svg></button>
+                <div aria-live="polite"><strong>Saturday, 12 December</strong><small>Today</small></div>
+                <button type="button" aria-label="Following day" title="Following day" id="following-day" disabled><svg class="icon i-ChevronRight" aria-hidden="true" focusable="false"><use href="#icon-ChevronRight"/></svg></button>
+              </div>
+              <div class="timeline" id="today">
+                <div class="event blue"><time datetime="12:34">12:34</time><details class="sheet "><summary><span class="line-text"><strong>Jamie</strong><small>Lunch logged – pasta with tomato and basil.</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><strong>Sam · 12:48</strong><small>Thanks, I’ve seen the lunch entry.</small></div></details></div>
+                <div class="event amber"><time datetime="12:34">12:34</time><details class="sheet "><summary><span class="line-text"><strong><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg> Lunch · 48 g</strong><small>Penne with tomato and basil</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><div class="split"><span>Penne</span><b>42 g</b></div><div class="split"><span>Tomato and basil sauce</span><b>6 g</b></div><div class="split"><strong>Total carbs</strong><strong>48 g</strong></div></div></details></div>
+                <div class="event green"><time datetime="11:40">11:40</time><div class="sheet"><strong>Grandma</strong><b class="pill">6.9 mmol/L</b><small>PE kit packed for tomorrow.</small></div></div>
+                <div class="event red"><time datetime="10:29">10:29</time><div class="sheet"><strong>Hypo resolved</strong><b class="pill">4.1 mmol/L</b><small>Resolved 10:29 · lowest 3.5 mmol/L</small></div></div>
+                <div class="event red"><time datetime="10:04">10:04</time><div class="sheet"><strong>Hypo started</strong><b class="pill" data-low>3.9 mmol/L</b><small>Started 10:04</small></div></div>
+                <div class="event blue"><time datetime="08:15">08:15</time><div class="sheet"><strong>Jamie</strong><small>Spare supplies are in the front pocket.</small></div></div>
+                <div class="event green"><time datetime="07:30">07:30</time><div class="sheet"><strong>Sam</strong><small>Swimming bag is by the door.</small></div></div>
+              </div>
+              <div class="timeline" id="yesterday" hidden>
+                <div class="event blue"><time datetime="16:10">16:10</time><div class="sheet"><strong>Jamie</strong><small>Picked up Alex’s backpack.</small></div></div>
+                <div class="event green"><time datetime="15:20">15:20</time><div class="sheet"><strong>School team</strong><small>The lunch box is in the side pocket.</small></div></div>
+                <div class="event amber"><time datetime="12:25">12:25</time><details class="sheet "><summary><span class="line-text"><strong><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg> Lunch · 42 g</strong><small>Sandwich and yoghurt</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><div class="split"><span>Sandwich</span><b>30 g</b></div><div class="split"><span>Yoghurt</span><b>12 g</b></div></div></details></div>
+                <div class="event green"><time datetime="09:10">09:10</time><div class="sheet"><strong>School team</strong><small>PE is after lunch today.</small></div></div>
+              </div>
+            </div>
+          </section>
+          <section class="screen" role="tabpanel" tabindex="0" aria-labelledby="tab-glucose" id="glucose" inert>
+            <div class="inside">
+              <div class="sheet">
+                <div class="split"><strong>24-Hour Summary</strong><small>Updated 1 minute ago</small></div>
+                <div class="metrics "><div><b class="in">6.1</b><span>Current</span></div><div><b class="">6.4</b><span>Avg mmol/L</span></div><div><b class="lo">3.5</b><span>Min</span></div><div><b class="hi">8.6</b><span>Max</span></div></div>
+                <div class="metrics "><div><b class="in">99%</b><span>In range</span></div><div><b class="lo">1</b><span>Hypos</span></div><div><b class="hi">0</b><span>Hypers</span></div></div>
+              </div>
+              <div class="segments range" role="group" aria-label="Chart window">
+                <button type="button" aria-pressed="false" data-hours="1">1hr</button>
+                <button type="button" aria-pressed="true" data-hours="4">4hr</button>
+              </div>
+              <div class="sheet chart">
+                <div class="split"><strong>Glucose Trend</strong><small id="window-label" aria-live="polite">Last 4 hours</small></div>
+                <div class="plot">
+                  <svg viewBox="0 0 240 140" preserveAspectRatio="none" role="img" aria-label="Fictional trend, with a lunch marker at 12:34 and a final reading of 6.1 mmol/L at 13:14.">
+                    <rect width="240" y="20" height="100" fill="var(--range)" opacity=".08"/>
+                    <path d="M0 20H240M0 120H240" stroke="var(--high)" opacity=".6" stroke-dasharray="3 3" fill="none"/>
+                    <path d="M0 0H240M0 60H240M0 100H240M0 140H240M60 0V140M120 0V140M180 0V140" stroke="var(--line)" fill="none" vector-effect="non-scaling-stroke"/>
+                    <svg id="trace" width="240" height="140" viewBox="0 0 240 140" preserveAspectRatio="none">
+                      <g fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+                        <path d="M0 99L5 101 10 94 15 96 20 102 25 107 30 111 35 115 40 117 45 119 50 121" stroke="var(--range)" vector-effect="non-scaling-stroke"/>
+                        <path d="M50 121L55 123 60 125 65 124 70 122 75 119" stroke="var(--low)" vector-effect="non-scaling-stroke"/>
+                        <path d="M75 119L80 115 85 108 90 104 95 101 100 80 105 78 110 74 115 75 120 78 125 80 130 83 135 86 140 90 145 93 150 96 155 99 160 101 165 103 170 104 175 105 180 106 185 105 190 104 195 101 200 96 205 100 210 99 215 98 220 98 225 99 230 99 235 99 240 99" stroke="var(--range)" vector-effect="non-scaling-stroke"/>
+                      </g>
+                    </svg>
+                  </svg>
+                  <button class="meal-pin" aria-expanded="false" aria-controls="chart-lunch" aria-label="Lunch at 12:34, 48 grams of carbs">48g</button>
+                  <div class="y-axis" aria-hidden="true"><span>16</span><span>14</span><span>10</span><span>6</span><span>4</span><span>2</span></div>
+                </div>
+                <div class="x-axis" aria-hidden="true"><span>09:14</span><span>10:14</span><span>11:14</span><span>12:14</span><span>13:14</span></div>
+                <div class="key"><span>Low</span><span>In range</span><span>High</span><small>mmol/L</small></div>
+                <div id="chart-lunch" hidden><strong>12:34 · Lunch</strong><small>Penne with tomato and basil · 48 g carbs</small><button type="button" class="app-row" data-jump="carbs">View meal<svg class="icon i-ChevronRight" aria-hidden="true" focusable="false"><use href="#icon-ChevronRight"/></svg></button></div>
+              </div>
+              <h2>Recent readings · mmol/L</h2>
+              <div class="sheet">
+                <div class="split"><time datetime="13:14">13:14</time><b class="in">6.1</b></div>
+                <div class="split"><time datetime="13:09">13:09</time><b class="in">6.1</b></div>
+                <div class="split"><time datetime="13:04">13:04</time><b class="in">6.1</b></div>
+                <div class="split"><time datetime="12:59">12:59</time><b class="in">6.1</b></div>
+                <div class="split"><time datetime="12:54">12:54</time><b class="in">6.2</b></div>
+                <div class="split"><time datetime="12:49">12:49</time><b class="in">6.2</b></div>
+              </div>
+            </div>
+          </section>
+          <section class="screen" role="tabpanel" tabindex="0" aria-labelledby="tab-carbs" id="carbs" inert>
+            <div class="inside">
+              <div class="sheet">
+                <strong>Carbs for Alex</strong>
+                <div class="metrics "><div><b class="accent">48g</b><span>Last meal</span></div><div><b class="">41m</b><span>Since carbs</span></div><div><b class="word">Porridge</b><span>Favourite</span></div></div>
+              </div>
+              <details class="sheet note"><summary><span class="badge blue"><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg></span><span class="line-text"><strong>Penne with tomato and basil</strong><small>48 g carbs · Lunch</small></span><time datetime="12:34">12:34</time><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><div class="split"><span>Penne</span><b>42 g</b></div><div class="split"><span>Tomato and basil sauce</span><b>6 g</b></div><div class="split"><strong>Total carbs</strong><strong>48 g</strong></div></div></details>
+              <h2>Alex’s usuals</h2>
+              <div class="usuals">
+                <div class="sheet"><span><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg><svg class="icon i-Star" aria-hidden="true" focusable="false"><use href="#icon-Star"/></svg></span><strong>Porridge</strong><b>18 g carbs</b></div>
+                <div class="sheet"><span><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg><svg class="icon i-Star" aria-hidden="true" focusable="false"><use href="#icon-Star"/></svg></span><strong>Yoghurt</strong><b>12 g carbs</b></div>
+                <div class="sheet"><span><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg><svg class="icon i-Star" aria-hidden="true" focusable="false"><use href="#icon-Star"/></svg></span><strong>Toast</strong><b>18 g carbs</b></div>
+                <div class="sheet"><span><svg class="icon i-Apple" aria-hidden="true" focusable="false"><use href="#icon-Apple"/></svg><svg class="icon i-Star" aria-hidden="true" focusable="false"><use href="#icon-Star"/></svg></span><strong>Fruit salad</strong><b>15 g carbs</b></div>
+              </div>
+              <h2>Recent food</h2>
+              <details class="sheet "><summary><span class="badge blue"><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg></span><span class="line-text"><strong>Penne with tomato and basil</strong><small>Today, 12:34 · 48 g</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><div class="split"><span>Penne</span><b>42 g</b></div><div class="split"><span>Tomato and basil sauce</span><b>6 g</b></div><div class="split"><strong>Total carbs</strong><strong>48 g</strong></div></div></details>
+              <div class="sheet note"><span class="badge amber"><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg></span><span class="line-text"><strong>Sandwich and yoghurt</strong><small>Yesterday · 42 g carbs</small></span><time datetime="12:25">12:25</time></div>
+              <div class="sheet note"><span class="badge amber"><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg></span><span class="line-text"><strong>Porridge</strong><small>Thursday · 18 g carbs</small></span><time datetime="08:10">08:10</time></div>
+              <button type="button" class="app-row" data-jump="diary">View diary<svg class="icon i-ChevronRight" aria-hidden="true" focusable="false"><use href="#icon-ChevronRight"/></svg></button>
+            </div>
+          </section>
+          <section class="screen" role="tabpanel" tabindex="0" aria-labelledby="tab-care" id="care" inert>
+            <div class="inside">
+              <div class="sheet"><strong>Care &amp; Supplies</strong></div>
+              <div class="segments" role="group" aria-label="Care sections"><button type="button" aria-controls="supplies" aria-pressed="true">Supplies</button><button type="button" aria-controls="travel" aria-pressed="false">Travel</button><button type="button" aria-controls="documents" aria-pressed="false">Documents</button><button type="button" aria-controls="blood-tests" aria-pressed="false">Blood Tests</button></div>
+              <div id="supplies">
+                <div class="sheet"><div class="metrics "><div><b class="">4</b><span>Tracked</span></div><div><b class="hi">1</b><span>Low stock</span></div><div><b class="hi">0</b><span>Expiring</span></div><div><b class="">0</b><span>Not set up</span></div></div></div>
+                <h2>Supplies</h2>
+                <details class="sheet "><summary><span class="badge blue"><svg class="icon i-Package" aria-hidden="true" focusable="false"><use href="#icon-Package"/></svg></span><span class="line-text"><strong>Dexcom G7 Sensor</strong><small>3 sensors available</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><strong>Next change</strong><small>18 Dec 2026 at 13:15</small></div></details>
+                <div class="sheet note"><span class="badge red"><svg class="icon i-Droplet" aria-hidden="true" focusable="false"><use href="#icon-Droplet"/></svg></span><span class="line-text"><strong>Finger Prick Strips</strong><small>18 strips available · Low stock</small></span></div>
+                <details class="sheet "><summary><span class="badge blue"><svg class="icon i-Box" aria-hidden="true" focusable="false"><use href="#icon-Box"/></svg></span><span class="line-text"><strong>Lancets</strong><small>34 lancets available</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more">Last stock check · 11 December</div></details>
+                <details class="sheet "><summary><span class="badge amber"><svg class="icon i-Package" aria-hidden="true" focusable="false"><use href="#icon-Package"/></svg></span><span class="line-text"><strong>Pod</strong><small>7 pods available</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more"><strong>Next change</strong><small>14 Dec 2026 at 13:15</small></div></details>
+                <h2>Upcoming</h2>
+                <div class="sheet note"><span class="badge blue"><svg class="icon i-CalendarDays" aria-hidden="true" focusable="false"><use href="#icon-CalendarDays"/></svg></span><span class="line-text"><strong>Pod change</strong><small>Monday, 14 December</small></span></div>
+                <div class="sheet note"><span class="badge blue"><svg class="icon i-CalendarDays" aria-hidden="true" focusable="false"><use href="#icon-CalendarDays"/></svg></span><span class="line-text"><strong>Sensor change</strong><small>Friday, 18 December</small></span></div>
+              </div>
+              <div id="travel" hidden>
+                <div class="sheet note"><span class="badge amber"><svg class="icon i-Plane" aria-hidden="true" focusable="false"><use href="#icon-Plane"/></svg></span><span class="line-text"><strong>Portugal</strong><small>4 items still need packing</small></span></div>
+                <h2>Medical supplies</h2><div class="sheet"><div class="split">Pods<span class="in"><svg class="icon i-CircleCheck" aria-hidden="true" focusable="false"><use href="#icon-CircleCheck"/></svg> Packed</span></div><div class="split">Lancets<span class="in"><svg class="icon i-CircleCheck" aria-hidden="true" focusable="false"><use href="#icon-CircleCheck"/></svg> Packed</span></div><div class="split">Finger prick strips<small>To pack</small></div></div>
+                <h2>Travel bag</h2><div class="sheet"><div class="split">Glucose tablets<span class="in"><svg class="icon i-CircleCheck" aria-hidden="true" focusable="false"><use href="#icon-CircleCheck"/></svg> Packed</span></div><div class="split">Snacks for delays<small>To pack</small></div></div>
+                <h2>Documents</h2><div class="sheet"><div class="split">Doctor’s letter<span class="in"><svg class="icon i-CircleCheck" aria-hidden="true" focusable="false"><use href="#icon-CircleCheck"/></svg> Packed</span></div><div class="split">Airport security letter<span class="in"><svg class="icon i-CircleCheck" aria-hidden="true" focusable="false"><use href="#icon-CircleCheck"/></svg> Packed</span></div><div class="split">Travel insurance documents<small>To pack</small></div><div class="split">Passport<small>To pack</small></div></div>
+              </div>
+              <div id="documents" hidden>
+                <h2>Travel documents</h2>
+                <details class="sheet "><summary><span class="badge blue"><svg class="icon i-FileText" aria-hidden="true" focusable="false"><use href="#icon-FileText"/></svg></span><span class="line-text"><strong>Doctor’s letter</strong><small>December 2026</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more">Travel to Portugal · Packed</div></details>
+                <details class="sheet "><summary><span class="badge blue"><svg class="icon i-FileText" aria-hidden="true" focusable="false"><use href="#icon-FileText"/></svg></span><span class="line-text"><strong>Airport security letter</strong><small>December 2026</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more">Travel to Portugal · Packed</div></details>
+                <h2>School documents</h2>
+                <details class="sheet "><summary><span class="badge blue"><svg class="icon i-FileText" aria-hidden="true" focusable="false"><use href="#icon-FileText"/></svg></span><span class="line-text"><strong>School care plan</strong><small>September 2026</small></span><svg class="icon i-ChevronDown" aria-hidden="true" focusable="false"><use href="#icon-ChevronDown"/></svg></summary><div class="more">Autumn term · Shared with school</div></details>
+              </div>
+              <div id="blood-tests" hidden>
+                <h2>HbA1c history</h2>
+                <div class="sheet note"><span class="badge purple"><svg class="icon i-Droplet" aria-hidden="true" focusable="false"><use href="#icon-Droplet"/></svg></span><span class="line-text"><strong>7 December 2026</strong><small>HbA1c</small></span><b>49 mmol/mol</b></div>
+                <div class="sheet note"><span class="badge purple"><svg class="icon i-Droplet" aria-hidden="true" focusable="false"><use href="#icon-Droplet"/></svg></span><span class="line-text"><strong>8 September 2026</strong><small>HbA1c</small></span><b>51 mmol/mol</b></div>
+                <div class="sheet note"><span class="badge purple"><svg class="icon i-Droplet" aria-hidden="true" focusable="false"><use href="#icon-Droplet"/></svg></span><span class="line-text"><strong>2 June 2026</strong><small>HbA1c</small></span><b>50 mmol/mol</b></div>
+                <div class="sheet note"><span class="badge purple"><svg class="icon i-Droplet" aria-hidden="true" focusable="false"><use href="#icon-Droplet"/></svg></span><span class="line-text"><strong>3 March 2026</strong><small>HbA1c</small></span><b>52 mmol/mol</b></div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="app-tabs" role="tablist" aria-label="App sections">
+          <button type="button" id="tab-home" role="tab" aria-controls="home" aria-selected="true" tabindex="0"><svg class="icon i-House" aria-hidden="true" focusable="false"><use href="#icon-House"/></svg>Home</button>
+          <button type="button" id="tab-diary" role="tab" aria-controls="diary" aria-selected="false" tabindex="-1"><svg class="icon i-BookOpen" aria-hidden="true" focusable="false"><use href="#icon-BookOpen"/></svg>Diary</button>
+          <button type="button" id="tab-glucose" role="tab" aria-controls="glucose" aria-selected="false" tabindex="-1"><svg class="icon i-Activity" aria-hidden="true" focusable="false"><use href="#icon-Activity"/></svg>Glucose</button>
+          <button type="button" id="tab-carbs" role="tab" aria-controls="carbs" aria-selected="false" tabindex="-1"><svg class="icon i-Utensils" aria-hidden="true" focusable="false"><use href="#icon-Utensils"/></svg>Carbs</button>
+          <button type="button" id="tab-care" role="tab" aria-controls="care" aria-selected="false" tabindex="-1"><svg class="icon i-BriefcaseMedical" aria-hidden="true" focusable="false"><use href="#icon-BriefcaseMedical"/></svg>Care</button>
+        </div>
+      </div>
+      <div class="demo-story">
+        <div aria-live="polite" aria-atomic="true">
+          <div data-story="home">
+            <h2>Alex’s afternoon at a glance</h2>
+            <p>The latest reading and the notes around it sit together. At 13:15, Sam can see that Jamie has already logged lunch.</p>
+          </div>
+          <div data-story="diary" hidden>
+            <h2>One lunch, one shared record</h2>
+            <p>Jamie’s note, Sam’s reply and Alex’s lunch are together on the timeline. The daily summary covers today, not the last 24 hours.</p>
+          </div>
+          <div data-story="glucose" hidden>
+            <h2>See lunch on the graph</h2>
+            <p>The 48 g marker shows when Alex had lunch. The chart window changes independently of the 24-hour summary above it.</p>
+          </div>
+          <div data-story="carbs" hidden>
+            <h2>The story behind 48 g</h2>
+            <p>Jamie recorded the pasta and sauce separately. Alex’s usual foods sit below the meal, ready for another day.</p>
+          </div>
+          <div data-story="care" hidden>
+            <h2>Supplies and time away</h2>
+            <p>The family can see what’s left at home and what still needs packing for Portugal, alongside documents and blood test history.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn" href="contact.html" data-invite>Request an invite <svg class="icon i-ArrowRight" aria-hidden="true" focusable="false"><use href="#icon-ArrowRight"/></svg></a>
+          <a class="text-link" href="families.html">Family access <svg class="icon i-UsersRound" aria-hidden="true" focusable="false"><use href="#icon-UsersRound"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="DiabetesLink home"><img src="assets/diabeteslink-wordmark.png" width="1098" height="259" alt="DiabetesLink" loading="lazy"></a>
+      <a href="contact.html">Contact</a>
+      <a href="mailto:linkimaginations@icloud.com">linkimaginations@icloud.com</a>
+      <a href="https://linkimaginations.github.io/diabeteslink-app-privacy/">Privacy policy</a>
+      <span>&copy; 2026 DiabetesLink</span>
+    </div>
+  </footer>
+</body>
+</html>
